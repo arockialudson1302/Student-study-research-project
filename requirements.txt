@@ -1,0 +1,9 @@
+streamlit
+ollama
+pypdf
+langchain-core
+langchain-community
+langchain-text-splitters
+langgraph
+faiss-cpu
+mcp<2
